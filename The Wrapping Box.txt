@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wrapping Box | Trousseau packing and plate decoration</title>
+<meta name="claude:search" content="Landing page for The Wrapping Box, a custom trousseau packing and ceremony plate decoration business. Visitors fill in a short enquiry form and send their order details on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7f8;--card:#fff;--ink:#351427;--mute:#74566a;--rani:#a80f5c;--gold:#eeaa1c;--line:#ecd3de;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#22101b;--card:#301826;--ink:#fdeef4;--mute:#d3b3c5;--rani:#ff7db6;--line:#56304a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#22101b;--card:#301826;--ink:#fdeef4;--mute:#d3b3c5;--rani:#ff7db6;--line:#56304a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2;margin:0 0 12px}
+h1{font-size:clamp(2.2rem,7vw,3.8rem)}h2{font-size:1.8rem}h3{font-size:1.2rem;color:var(--rani);margin:0}
+section,header,footer{max-width:760px;margin:auto;padding:36px 20px}
+header{text-align:center}
+.ribbon{height:16px;background:linear-gradient(90deg,transparent calc(50% - 22px),var(--gold) 0 calc(50% + 22px),transparent 0),#a80f5c}
+.brand{font:1.3rem Marcellus,Georgia,serif;color:var(--rani);margin:0 0 20px}
+.btn{display:inline-block;background:#a80f5c;color:#fff;border:0;border-radius:30px;padding:13px 28px;font:600 1rem Mukta,sans-serif;cursor:pointer;text-decoration:none}
+dl{margin:0}dl div{border-top:1px solid var(--line);padding:14px 0}dd{margin:0;color:var(--mute)}
+ol{padding-left:20px}
+form{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:12px;padding:22px}
+label{display:block;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#result{margin-top:16px}#result pre{white-space:pre-wrap;background:var(--bg);padding:12px;border-radius:8px;font:inherit}
+footer{text-align:center;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="ribbon"></div>
+<header>
+<p class="brand">The Wrapping Box</p>
+<h1>Your gifts, wrapped for the ceremony</h1>
+<p>Customised trousseau packing and plate decoration for weddings, engagements, ear piercing ceremonies and baby showers.</p>
+<a class="btn" href="#enquire">Check price for my function</a>
+</header>
+<section>
+<h2>What we decorate</h2>
+<dl>
+<div><h3>Wedding</h3><dd>Trousseau packing and decorated plates in your wedding colours.</dd></div>
+<div><h3>Engagement</h3><dd>Ring plates, gift plates and matching hampers for both families.</dd></div>
+<div><h3>Ear piercing ceremony</h3><dd>Cheerful plates and packing made around your little one’s day.</dd></div>
+<div><h3>Baby shower</h3><dd>Plates for bangles, sweets, fruits and gifts for the mother-to-be.</dd></div>
+</dl>
+</section>
+<section>
+<h2>How ordering works</h2>
+<ol><li>Tell us your function date, quantity and budget.</li><li>We confirm availability and share designs and a quote on WhatsApp.</li><li>You approve the design and pay an advance to book your date.</li></ol>
+</section>
+<section id="enquire">
+<h2>Tell us about your function</h2>
+<form id="f">
+<label>Function<select name="Function" required><option value="">Choose one</option><option>Wedding</option><option>Engagement</option><option>Ear piercing ceremony</option><option>Baby shower</option><option>Other</option></select></label>
+<label>Function date<input type="date" name="Date" required></label>
+<label>Number of plates or gifts<input type="number" name="Quantity" min="1" required></label>
+<label>Budget per plate or gift<select name="Budget" required><option value="">Choose one</option><option value="Under ₹200">Under ₹200</option><option value="₹200 to ₹500">₹200 to ₹500</option><option value="₹500 to ₹1,000">₹500 to ₹1,000</option><option value="Above ₹1,000">Above ₹1,000</option></select></label>
+<label>When will you confirm the order?<select name="Confirming" required><option value="">Choose one</option><option value="This week">This week</option><option value="Within a month">Within a month</option><option value="Just exploring">I’m only looking for ideas</option></select></label>
+<label>Are you ready to pay an advance to book your date?<select name="Advance" required><option value="">Choose one</option><option>Yes</option><option>After seeing the quote</option><option>No</option></select></label>
+<label>City of the function<input name="City" required></label>
+<label>Your name<input name="Name" required></label>
+<label>WhatsApp number<input type="tel" name="Phone" required pattern="\+?[0-9 ]{10,15}" title="10 to 15 digits"></label>
+<label>Colours, theme or ideas (optional)<textarea name="Notes" rows="3"></textarea></label>
+<button class="btn">Send my enquiry</button>
+<div id="result" aria-live="polite"></div>
+</form>
+</section>
+<footer>The Wrapping Box, customised packing for family celebrations</footer>
+<div class="ribbon"></div>
+<script>
+// Put the business WhatsApp number here, with country code, digits only. Example format: 91XXXXXXXXXX
+const WHATSAPP = "919940166601";
+const f = document.getElementById("f"), out = document.getElementById("result");
+const t = new Date(); f.elements.Date.min = new Date(t - t.getTimezoneOffset()*60000).toISOString().slice(0,10);
+function grade(d){
+  if (d.Confirming === "Just exploring" || d.Advance === "No") return "C";
+  let s = 0;
+  if (d.Confirming === "This week") s += 2; else s += 1;
+  if (d.Advance === "Yes") s += 2;
+  if (d.Budget !== "Under ₹200") s += 1;
+  if (Number(d.Quantity) >= 10) s += 1;
+  if ((new Date(d.Date) - new Date()) / 864e5 <= 60) s += 1;
+  return s >= 5 ? "A" : "B";
+}
+f.addEventListener("submit", e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(f)), g = grade(d);
+  out.textContent = "";
+  const p = document.createElement("p");
+  out.append(p);
+  if (g === "C") {
+    p.textContent = "Thank you for looking. Follow our page for new designs, and come back to this form when you are ready to book.";
+    return;
+  }
+  const msg = "Hi The Wrapping Box, here is my enquiry.\n" + Object.entries(d).filter(x => x[1]).map(x => x[0] + ": " + x[1]).join("\n") + "\nRef: TWB-" + g;
+  if (WHATSAPP) {
+    p.textContent = "One last step: send your details to us on WhatsApp.";
+    const a = document.createElement("a");
+    a.className = "btn"; a.target = "_blank"; a.rel = "noopener";
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
+    a.textContent = "Send on WhatsApp";
+    out.append(a);
+  } else {
+    p.textContent = "Preview mode: add the WhatsApp number to the page to enable sending. This is the message you would receive:";
+    const pre = document.createElement("pre"); pre.textContent = msg; out.append(pre);
+  }
+});
+</script>
+</body>
+</html>
